@@ -102,8 +102,8 @@ Building practical applications with Java, SQL, and backend technologies.
 
 <div align="center">
 
-<a href="https://github.com/Adii995/AnnSevak--Food-Waste-Reduction-Platform-">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Adii995&repo=AnnSevak--Food-Waste-Reduction-Platform-&theme=tokyonight&hide_border=true" alt="AnnSevak repository card"/>
+<a href="[https://github.com/Adii995/AnnSevak--Food-Waste-Reduction-Platform-](https://github.com/Adii995/AnnSevak-Food-Waste-Reduction-Platform)">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Adii995&repo=AnnSevak-Food-Waste-Reduction-Platform-&theme=tokyonight&hide_border=true" alt="AnnSevak repository card"/>
 </a>
 
 <a href="https://github.com/Adii995?tab=repositories">
