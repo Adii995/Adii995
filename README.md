@@ -1,4 +1,3 @@
-
 <!-- ===================== HEADER ===================== -->
 
 <div align="center">
@@ -102,9 +101,15 @@ Building practical applications with Java, SQL, and backend technologies.
 
 <div align="center">
 
-<a href="[https://github.com/Adii995/AnnSevak--Food-Waste-Reduction-Platform-](https://github.com/Adii995/AnnSevak-Food-Waste-Reduction-Platform)">
-  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Adii995&repo=AnnSevak-Food-Waste-Reduction-Platform-&theme=tokyonight&hide_border=true" alt="AnnSevak repository card"/>
+<a href="https://github.com/Adii995/AnnSevak-Food-Waste-Reduction-Platform">
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=Adii995&repo=AnnSevak-Food-Waste-Reduction-Platform&theme=tokyonight&hide_border=true" alt="AnnSevak repository card"/>
 </a>
+
+<br/>
+
+**📦 [Adii995/AnnSevak-Food-Waste-Reduction-Platform](https://github.com/Adii995/AnnSevak-Food-Waste-Reduction-Platform)**
+
+**🌐 Live:** [AnnSevak - Food Rescue Network](https://annsevak-food-waste-reduction-platform.onrender.com/)
 
 <a href="https://github.com/Adii995?tab=repositories">
   <img src="https://img.shields.io/badge/Explore-All%20Repositories-1f6feb?style=for-the-badge&logo=github" alt="All repositories"/>
@@ -131,7 +136,8 @@ A platform concept focused on connecting food donors with organizations that can
 - Surplus food listing and pickup requests
 - Food rescue and waste reduction
 
-[![Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Adii995/AnnSevak--Food-Waste-Reduction-Platform-)
+[![Repository](https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Adii995/AnnSevak-Food-Waste-Reduction-Platform)
+[![Live Demo](https://img.shields.io/badge/Live%20Website-2ea44f?style=for-the-badge&logo=render&logoColor=white)](https://annsevak-food-waste-reduction-platform.onrender.com/)
 
 </td>
 <td width="50%">
