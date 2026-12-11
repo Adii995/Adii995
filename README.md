@@ -109,7 +109,7 @@ Building practical applications with Java, SQL, and backend technologies.
 
 **📦 [Adii995/AnnSevak-Food-Waste-Reduction-Platform](https://github.com/Adii995/AnnSevak-Food-Waste-Reduction-Platform)**
 
-👉[![Live Demo](https://img.shields.io/badge/Live%20Website-2ea44f?style=for-the-badge&logo=render&logoColor=white)](https://annsevak-food-waste-reduction-platform.onrender.com/)
+[![Live Demo](https://img.shields.io/badge/Live%20Website-2ea44f?style=for-the-badge&logo=render&logoColor=white)](https://annsevak-food-waste-reduction-platform.onrender.com/)
 
 <a href="https://github.com/Adii995?tab=repositories">
   <img src="https://img.shields.io/badge/Explore-All%20Repositories-1f6feb?style=for-the-badge&logo=github" alt="All repositories"/>
